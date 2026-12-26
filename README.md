@@ -4,6 +4,7 @@
 
 [![Release][img_release]][releases] [![Build][img_build]][releases] [![Downloads][img_downloads]][releases]
 [![License][img_license]](LICENSE) ![PS5][img_ps5] ![Tested on firmware 14.00][img_firmware] ![14 languages][img_languages]
+[![Support me on Ko-fi][img_kofi]][kofi]
 
 A save manager for jailbroken PS5 consoles. It runs on the console itself, with a
 controller, and is based on [Apollo Save Tool](https://github.com/bucanero/apollo-ps4) by Bucanero.
@@ -81,6 +82,10 @@ download your saves until you close that window. Nobody can change or delete the
 [Open an issue](https://github.com/raulbatista94/hades-save-tool/issues) with your firmware, the game, and what you did.
 Look through logs and pictures before you post them: they can contain your account ID.
 
+## Support
+
+Hades is free. If it helped you, you can [support its development on Ko-fi][kofi].
+
 ## Source code
 
 This repository only holds the releases. Every release has the full source code of its version in
@@ -98,6 +103,7 @@ Licensed under the [GNU GPL v3](LICENSE). Not connected with Sony.
 
 [releases]: https://github.com/raulbatista94/hades-save-tool/releases
 [latest]: https://github.com/raulbatista94/hades-save-tool/releases/latest
+[kofi]: https://ko-fi.com/raulbatista
 [img_release]: https://img.shields.io/github/v/release/raulbatista94/hades-save-tool?label=release&color=2ee59d
 [img_build]: https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fraulbatista94%2Fhades-save-tool%2Fstatus%2Fbuild.json
 [img_downloads]: https://img.shields.io/github/downloads/raulbatista94/hades-save-tool/total
@@ -105,3 +111,4 @@ Licensed under the [GNU GPL v3](LICENSE). Not connected with Sony.
 [img_ps5]: https://img.shields.io/badge/-PS5-003791?style=flat&logo=playstation
 [img_firmware]: https://img.shields.io/badge/tested_on-14.00-555
 [img_languages]: https://img.shields.io/badge/languages-14-555
+[img_kofi]: https://img.shields.io/badge/Ko--fi-support_Hades-FF5E5B?logo=kofi&logoColor=white
