@@ -30,6 +30,7 @@ controller, and is based on [Apollo Save Tool](https://github.com/bucanero/apoll
 - Lists the saves on the console and on USB drives, with game artwork.
 - Copies saves to USB, decrypted or as they are, and brings them back.
 - Resigns saves to your account, also ones that come from another account.
+- Copies a save to another region of the same game, like from the European to the US version. The other version must be installed or have a save. Without a save, Hades asks you to start it once. Works for PS4 games, experimental for PS5 games.
 - Applies cheat patches. The online cheat collection is for PS4 games; for PS5 games you need your own patch files.
 - Backs up every save before changing or deleting it, and restores it from the menu.
 
@@ -41,7 +42,7 @@ controller, and is based on [Apollo Save Tool](https://github.com/bucanero/apoll
 - Shows the console's users and their account IDs.
 - Speaks 14 languages. The newest texts have not been checked by native speakers.
 
-**PS4 saves are experimental:** no PS4 game has loaded one from Hades yet.
+**Apart from region copies, PS4 saves are experimental.**
 
 ## Install
 
