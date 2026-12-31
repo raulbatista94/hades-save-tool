@@ -30,7 +30,7 @@ controller, and is based on [Apollo Save Tool](https://github.com/bucanero/apoll
 - Lists the saves on the console and on USB drives, with game artwork.
 - Copies saves to USB, decrypted or as they are, and brings them back.
 - Resigns saves to your account, also ones that come from another account.
-- Copies a save to another region of the same game, like from the European to the US version. The other version must be installed or have a save. Without a save, Hades asks you to start it once. Works for PS4 games, experimental for PS5 games.
+- Copies a save to another region of the same game, like from the European to the US version. The other version must be installed or have a save. Without a save, Hades asks you to start it once; if its game is not installed, it lists your installed games so you can pick the region. Works for PS4 and PS5 games. Back up the target save first.
 - Applies cheat patches. The online cheat collection is for PS4 games; for PS5 games you need your own patch files.
 - Backs up every save before changing or deleting it, and restores it from the menu.
 
@@ -47,14 +47,14 @@ controller, and is based on [Apollo Save Tool](https://github.com/bucanero/apoll
 ## Install
 
 You need a jailbroken PS5 with an ELF loader on port 9021, and a homebrew mounter
-such as ShadowMountPlus. It has been tested with AniketosHEN.
+such as ShadowMountPlus. No HEN daemon is required: Hades lifts its own sandbox
+through the ELF loader. It still works with a HEN running (Aniketos, etaHEN,
+OnionHEN or nexHEN), and uses it when there is one.
 
 1. Download `HadesSaveTool.zip` from the [newest release][latest].
 2. Unpack it into `/data/homebrew/`, so that you get `/data/homebrew/LAPY20004/`.
 3. `eboot.bin` and `sce_module/libc.prx` must be executable (mode 755). FTP clients can set this.
 4. Let your homebrew mounter scan for new apps, then open Hades from the home screen.
-
-`HadesSaveTool-read-only.zip` is the same app with every change to console saves turned off.
 
 ## Update
 
